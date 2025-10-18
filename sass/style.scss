@@ -173,3 +173,75 @@ header {
         box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
     }
 }
+
+/*Services*/
+
+.services {
+    position: relative;
+    text-align: center;
+    padding: 120px 15px 100px;
+    
+    .section-title {
+        font-size: 40px;
+        letter-spacing: -1px;
+        line-height: 75px;
+        text-transform: uppercase;
+        color: $color-dark;
+        font-weight: 700;
+        font-family: $font-secondary;
+        text-align: center;
+        margin-top: 5px;
+        margin-bottom: 20px;    
+    }
+
+    .section-lead {
+        font-size: 16px;
+        color: $color-muted;
+        font-weight: 400;
+        font-style: italic;
+        font-family: $font-secondary;
+        margin-bottom: 70px;
+    }
+
+    .service-icon {
+        width: 90px;
+        height: 90px;
+        margin: 0 auto 18px;
+        border: 3px solid $color-primary;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: $color-bg;
+        
+        i {
+            font-size: 36px;
+            color: $color-primary;
+            transition: transform 0.3s ease;
+        }
+        &:hover i {
+            transform: scale(1.1);
+        }
+    }
+
+    .service-title {
+        font-family: $font-secondary;
+        font-weight: $weight-semibold;
+        font-size: 18px;
+        text-transform: uppercase;
+        color: $color-dark;
+        margin-bottom: 8px;
+    }
+
+    .service-desc {
+        display: block;
+        font-family: $font-primary;
+        font-size: 13px;
+        line-height: 1.6;
+        color: $color-text;
+        margin: 0 auto;
+        white-space: normal;
+        word-break: break-word;
+        text-align: center;   
+    }
+}
