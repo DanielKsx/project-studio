@@ -1,3 +1,25 @@
-/* Global */
+/* Variables */
+/* Font families*/
+/* Font weights*/
+/* Colors*/
+/*golden*/
+/*Global*/
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIi4uL3Nhc3Mvc3R5bGUuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSxXQUFBIiwiZmlsZSI6InN0eWxlLmNzcyJ9 */
+body {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  color: #333;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+}
+
+/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIi4uL3Nhc3Mvc3R5bGUuc2NzcyIsInN0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSxjQUFBO0FBRUEsaUJBQUE7QUFLQSxnQkFBQTtBQU9BLFVBQUE7QUFDeUIsU0FBQTtBQU16QixTQUFBO0FBQ0E7RUFDSSxzQkFBQTtFQUNBLFNBQUE7RUFDQSxVQUFBO0FDZko7O0FEa0JBO0VBQ0ksb0NBMUJXO0VBMkJYLGdCQXJCYTtFQXNCYixXQWRTO0VBZVQsc0JBZE87RUFlUCxnQkFBQTtBQ2ZKOztBRGtCQTtFQUNJLGlCQUFBO0FDZkoiLCJmaWxlIjoic3R5bGUuY3NzIn0= */

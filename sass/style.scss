@@ -1,3 +1,39 @@
-/* Global */
+/* Variables */
 
-$font-stack: "Open Sans", sans-serif;
+/* Font families*/
+$font-primary: 'Open Sans', sans-serif;
+$font-secondary: 'Montserrat', sans-serif;
+$font-logo: 'Great Vibes', cursive;
+
+/* Font weights*/
+$weight-light: 300;
+$weight-regular: 400;
+$weight-semibold: 600;
+$weight-bold: 700;
+$weight-extrabold: 800;
+
+/* Colors*/
+$color-primary: #fdd835; /*golden*/
+$color-dark: #222;
+$color-text: #333;
+$color-bg: #fff;
+$color-muted: #777;
+
+/*Global*/
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: $font-primary;
+    font-weight: $weight-regular;
+    color: $color-text;
+    background-color: $color-bg; 
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+}
